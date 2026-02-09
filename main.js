@@ -1,7 +1,8 @@
-const searching = require('./Searching.js') //for es6 module we use import, export keywords...
+//By default it is now es6 module....(Check Type in Package.json file)
 
-console.log(searching);
+// const searching = require('./Searching.js') //for es6 module we use import, export keywords...
+import { linearSearch, binarySearch } from "./Searching.js";
 
-console.log(searching.linearSearch([10,20,13,8,5],8));
-console.log(searching.binarySearch([10,20,30,40,50,60,70,80,90,100],80));
+console.log(linearSearch([10,20,13,8,5],8));
+console.log(binarySearch([10,20,30,40,50,60,70,80,90,100],80));
 

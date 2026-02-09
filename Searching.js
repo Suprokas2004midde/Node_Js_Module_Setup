@@ -1,5 +1,5 @@
 //Byyy defaullt it is using commoun-js module (legacy)
-function linearSearch(arr, target) {
+export function linearSearch(arr, target) {
   for (let i = 0; i < arr.length; i++) {
     if (arr[i] === target) {
       return i;
@@ -8,7 +8,7 @@ function linearSearch(arr, target) {
   return -1;
 }
 
-function binarySearch(arr, target) {
+export function binarySearch(arr, target) {
   let left = 0;
   let right = arr.length - 1;
 
@@ -27,4 +27,4 @@ function binarySearch(arr, target) {
   return -1;
 }
 
-module.exports = { linearSearch, binarySearch }; //tHIS IS HOW WE EXPORT MULTIPLE FUNCTIIONS...
+// module.exports = { linearSearch, binarySearch }; //tHIS IS HOW WE EXPORT MULTIPLE FUNCTIIONS...
